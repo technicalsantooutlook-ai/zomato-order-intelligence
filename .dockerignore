@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.git/
+.github/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+logs/predictions.jsonl
+chroma_store/
+.cache/
+.DS_Store
+Thumbs.db
+.env

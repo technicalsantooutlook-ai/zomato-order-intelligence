@@ -1,0 +1,24 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Runtime logs and local vector store (explicitly excluded per spec)
+logs/predictions.jsonl
+chroma_store/
+
+# Hugging Face / model cache / OS & editor noise
+.cache/
+.DS_Store
+Thumbs.db
+.env
+*.pem
+*.key
