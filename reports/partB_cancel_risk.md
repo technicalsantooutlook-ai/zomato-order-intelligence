@@ -32,17 +32,17 @@
 - **At optimal threshold `0.14`:** Precision = `0.273`, Recall = `0.465`, F1 = `0.344`, Cost = `INR 20,940` (vs. `INR 26,040` at `0.50`)
 - **Confusion Matrix (test):** TN=`2041`, FP=`194`, FN=`84`, TP=`73`
 
-## Top 10 Drivers (Permutation Importance (validation))
+## Top 10 Drivers (Mean |SHAP| value (TreeExplainer on 400 train rows))
 
 | Feature | Importance |
 | :--- | ---: |
-| `distance_km` | 0.12696 |
-| `rider_load` | 0.11879 |
-| `payment_mode` | 0.09512 |
-| `order_value_inr` | 0.08909 |
-| `weather` | 0.04383 |
-| `promo_used` | 0.02843 |
-| `avg_prep_min` | 0.00901 |
-| `prep_time_min` | 0.00414 |
-| `price_tier` | 0.00368 |
-| `cuisine` | 0.00199 |
+| `num__distance_km` | 0.36252 |
+| `num__rider_load` | 0.35820 |
+| `cat__payment_mode_cod` | 0.34325 |
+| `num__order_value_inr` | 0.31258 |
+| `num__promo_used` | 0.20386 |
+| `cat__weather_heavy_rain` | 0.13440 |
+| `num__avg_prep_min` | 0.05047 |
+| `num__rating` | 0.03990 |
+| `cat__city_Mumbai` | 0.03710 |
+| `num__prep_time_min` | 0.03519 |
