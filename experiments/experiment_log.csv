@@ -1,0 +1,6 @@
+run,split,mae,rmse,r2,notes
+Ridge,5-fold CV,3.831,5.091,0.8776,Baseline candidate
+RandomForest,5-fold CV,4.0835,5.4171,0.8614,Baseline candidate
+GradientBoosting,5-fold CV,3.717,4.9691,0.8833,Baseline candidate
+GradientBoosting_tuned,5-fold CV,3.7133,,,"RandomizedSearchCV best params: {'model__n_estimators': 200, 'model__max_depth': 4, 'model__learning_rate': 0.05}"
+FINAL,test (20% held-out),3.6376,5.0027,0.885,Tuned GradientBoosting saved to models/eta_pipeline.joblib

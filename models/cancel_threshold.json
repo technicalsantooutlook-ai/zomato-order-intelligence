@@ -1,0 +1,10 @@
+{
+  "model": "GradientBoosting",
+  "optimal_threshold": 0.14,
+  "cost_fp_inr": 30.0,
+  "cost_fn_inr": 180.0,
+  "oof_cost_optimal_inr": 88560.0,
+  "oof_cost_default_050_inr": 104610.0,
+  "test_cost_optimal_inr": 20940.0,
+  "test_cost_default_050_inr": 26040.0
+}
