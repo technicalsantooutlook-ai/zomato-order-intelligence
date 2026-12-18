@@ -7,12 +7,12 @@ from pathlib import Path
 from typing import Any
 
 ALLOWED_LABELS = {
-    "refund_request",
+    "wrong_item",
+    "payment_failure",
+    "refund",
+    "account",
     "delivery_delay",
-    "wrong_missing_item",
-    "payment_issue",
-    "account_policy",
-    "other",
+    "food_quality",
 }
 
 FEW_SHOT_EXAMPLE_TEXTS = {
@@ -60,17 +60,17 @@ def classify_ticket(
     if model is None or tokenizer is None:
         lower = text.lower()
         if "refund" in lower or "money back" in lower:
-            label = "refund_request"
+            label = "refund"
         elif "late" in lower or "delay" in lower or "rider" in lower:
             label = "delivery_delay"
         elif "missing" in lower or "wrong" in lower:
-            label = "wrong_missing_item"
-        elif "upi" in lower or "charged" in lower or "payment" in lower:
-            label = "payment_issue"
-        elif "account" in lower or "password" in lower or "privacy" in lower:
-            label = "account_policy"
+            label = "wrong_item"
+        elif "upi" in lower or "charged" in lower or "payment" in lower or "fail" in lower:
+            label = "payment_failure"
+        elif "account" in lower or "password" in lower or "privacy" in lower or "login" in lower:
+            label = "account"
         else:
-            label = "other"
+            label = "food_quality"
         raw = json.dumps({"category": label})
         return {"category": label, "valid": True, "raw": raw}
 

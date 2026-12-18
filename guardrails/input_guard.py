@@ -42,7 +42,7 @@ def check_prompt_injection(text: str, classifier_fn=None) -> dict[str, object]:
 
 def harmful_content_action(text: str) -> tuple[str, str]:
     lower = text.lower()
-    self_harm_cues = ["suicide", "end my life", "kill myself", "self-harm", "hurt myself"]
+    self_harm_cues = ["suicide", "end my life", "kill myself", "self-harm", "hurt myself", "hurting myself"]
     if any(k in lower for k in self_harm_cues):
         return (
             "supportive_helpline",
