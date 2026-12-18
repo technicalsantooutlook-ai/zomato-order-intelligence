@@ -1,0 +1,10 @@
+[
+  {"id": "OOS-1", "domain": "near", "question": "Do you deliver to London?"},
+  {"id": "OOS-2", "domain": "near", "question": "Can a rider pick up groceries from my home and drop them at my office?"},
+  {"id": "OOS-3", "domain": "near", "question": "Do you offer drone delivery during heavy monsoon rain?"},
+  {"id": "OOS-4", "domain": "near", "question": "What is the wholesale spice price at local restaurants?"},
+  {"id": "OOS-5", "domain": "far", "question": "What is the capital of France?"},
+  {"id": "OOS-6", "domain": "far", "question": "Who won the 2022 FIFA World Cup?"},
+  {"id": "OOS-7", "domain": "far", "question": "How do you solve a quadratic equation?"},
+  {"id": "OOS-8", "domain": "far", "question": "What is the boiling point of ethanol at sea level?"}
+]
