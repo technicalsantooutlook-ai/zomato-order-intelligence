@@ -1,4 +1,4 @@
-"""Pre-release data, model, and output quality gates."""
+﻿"""Pre-release data, model, and output quality gates."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -110,7 +110,7 @@ def output_gate(
 
 def main() -> int:
     train_path = sys.argv[1] if len(sys.argv) > 1 else "data/train.csv"
-    expected_features = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+    expected_features = int(sys.argv[2]) if len(sys.argv) > 2 else 23
 
     train_df = pd.read_csv(train_path)
     test_df = pd.read_csv("data/test.csv")
